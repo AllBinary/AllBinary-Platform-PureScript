@@ -1,0 +1,285 @@
+-- 
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- *
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- *
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- *
+-- * Created By: Travis Berthelot
+-- *
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.input.motion.button
+-- jclass BasicTouchInputFactory extends Object
+-- jfield BasicTouchInputFactory logUtil SPECIAL_BUTTON_SIX SPECIAL_BUTTON_FIVE SPECIAL_BUTTON_FOUR SPECIAL_BUTTON_THREE SPECIAL_BUTTON_TWO SPECIAL_BUTTON_ONE UP LEFT RIGHT DOWN NONE initialized list
+c_BasicTouchInputFactory__sinit :: JRef
+c_BasicTouchInputFactory__sinit = jnewref 0.0
+c_BasicTouchInputFactory__sv_instance :: JRef
+c_BasicTouchInputFactory__sv_instance = jnewref 0.0
+c_BasicTouchInputFactory__sget_instance :: JUnit -> Number
+c_BasicTouchInputFactory__sget_instance _ =
+  jseq
+    [ (c_BasicTouchInputFactory__clinit ju)
+    , (jrd c_BasicTouchInputFactory__sv_instance)
+    ]
+c_BasicTouchInputFactory__sset_instance :: Number -> Number
+c_BasicTouchInputFactory__sset_instance jp_v = do
+  v <- jnewref jp_v
+  jseq
+    [ (c_BasicTouchInputFactory__clinit ju)
+    , jwr c_BasicTouchInputFactory__sv_instance (jrd v)
+    , (jrd v)
+    ]
+c_BasicTouchInputFactory__clinit :: JUnit -> Number
+c_BasicTouchInputFactory__clinit _ =
+  if ((jrd c_BasicTouchInputFactory__sinit) /= 0.0)
+    then (0.0)
+    else (jseq
+        [ jwr c_BasicTouchInputFactory__sinit 1.0
+        , (c_Object__clinit ju)
+        , jwr c_BasicTouchInputFactory__sv_instance (jgetf_NULL_OBJECT (c_NullUtil__s_getInstance_0 ju))
+        , 0.0
+        ])
+c_BasicTouchInputFactory__initFields :: Number -> Number
+c_BasicTouchInputFactory__initFields jp_this = do
+  this <- jnewref jp_this
+  jr_catchReturn (\_ -> jseq
+        [ (c_BasicTouchInputFactory__uset_logUtil (jrd this) (c_LogUtil__s_getInstance_0 ju))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_SPECIAL_BUTTON_SIX (jrd this) (c_TouchButtonInput__new_2 (ji ((jgetf_MAX (c_InputFactory__s_getInstance_0 ju)) - 30.0)) (jr_str (jr_lit "jls_6f4ace4b8c59b17e"))))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_SPECIAL_BUTTON_FIVE (jrd this) (c_TouchButtonInput__new_2 (ji ((jgetf_MAX (c_InputFactory__s_getInstance_0 ju)) - 31.0)) (jr_str (jr_lit "jls_bee0f7f658398a88"))))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_SPECIAL_BUTTON_FOUR (jrd this) (c_TouchButtonInput__new_2 (ji ((jgetf_MAX (c_InputFactory__s_getInstance_0 ju)) - 32.0)) (jr_str (jr_lit "jls_b5aac9bbead9ecd3"))))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_SPECIAL_BUTTON_THREE (jrd this) (c_TouchButtonInput__new_2 (ji ((jgetf_MAX (c_InputFactory__s_getInstance_0 ju)) - 33.0)) (jr_str (jr_lit "jls_e4b0308f1c08e4b7"))))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_SPECIAL_BUTTON_TWO (jrd this) (c_TouchButtonInput__new_2 (ji ((jgetf_MAX (c_InputFactory__s_getInstance_0 ju)) - 34.0)) (jr_str (jr_lit "jls_6f3694e281a2a048"))))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_SPECIAL_BUTTON_ONE (jrd this) (c_TouchButtonInput__new_2 (ji ((jgetf_MAX (c_InputFactory__s_getInstance_0 ju)) - 35.0)) (jr_str (jr_lit "jls_32e47cd74038b8a7"))))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_UP (jrd this) (c_TouchButtonInput__new_2 (ji ((jgetf_MAX (c_InputFactory__s_getInstance_0 ju)) - 36.0)) (jr_str (jr_lit "jls_1bf5573b0ad52ca8"))))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_LEFT (jrd this) (c_TouchButtonInput__new_2 (ji ((jgetf_MAX (c_InputFactory__s_getInstance_0 ju)) - 37.0)) (jr_str (jr_lit "jls_58db849edac20541"))))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_RIGHT (jrd this) (c_TouchButtonInput__new_2 (ji ((jgetf_MAX (c_InputFactory__s_getInstance_0 ju)) - 38.0)) (jr_str (jr_lit "jls_04745aa65cb86251"))))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_DOWN (jrd this) (c_TouchButtonInput__new_2 (ji ((jgetf_MAX (c_InputFactory__s_getInstance_0 ju)) - 39.0)) (jr_str (jr_lit "jls_7338a9c023134a0b"))))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_NONE (jrd this) (c_TouchButtonInput__new_2 (ji ((jgetf_MAX (c_InputFactory__s_getInstance_0 ju)) - 40.0)) (jr_str (jr_lit "jls_381627bf5b079ffe"))))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_initialized (jrd this) 0.0)
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__uset_list (jrd this) (c_BasicArrayListD__new_0 ju))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , 0.0
+        ])
+c_BasicTouchInputFactory__init_0 :: Number -> Number
+c_BasicTouchInputFactory__init_0 jp_this = do
+  this <- jnewref jp_this
+  jr_catchReturn (\_ -> jseq
+        [ (c_Object__init_0 (jrd this))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_BasicTouchInputFactory__initFields (jrd this))
+        ])
+c_BasicTouchInputFactory__new_0 :: JUnit -> Number
+c_BasicTouchInputFactory__new_0 _ = do
+  this <- jnewref 0.0
+  jr_catchReturn (\_ -> jseq
+        [ (c_BasicTouchInputFactory__clinit ju)
+        , jwr this (jnew jcid_BasicTouchInputFactory jsize_BasicTouchInputFactory)
+        , (c_BasicTouchInputFactory__init_0 (jrd this))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jrd this)
+        ])
+c_BasicTouchInputFactory__s_getInstance_0 :: JUnit -> Number
+c_BasicTouchInputFactory__s_getInstance_0 _ =
+  jr_catchReturn (\_ -> jseq
+        [ (c_BasicTouchInputFactory__clinit ju)
+        , if ((c_BasicTouchInputFactory__sget_instance ju) == (jgetf_NULL_OBJECT (c_NullUtil__s_getInstance_0 ju)))
+            then (jseq
+                [ (c_BasicTouchInputFactory__sset_instance (c_BasicTouchInputFactory__new_0 ju))
+                , if ((jrd jexc) /= 0.0)
+                    then ((jr_return 0.0))
+                    else (0.0)
+                ])
+            else (0.0)
+        , (c_BasicTouchInputFactory__sget_instance ju)
+        ])
+c_BasicTouchInputFactory__m_init_1__pO :: Number -> Number -> Number
+c_BasicTouchInputFactory__m_init_1__pO jp_this jp_p_inputToGameKeyMapping = do
+  this <- jnewref jp_this
+  p_inputToGameKeyMapping <- jnewref jp_p_inputToGameKeyMapping
+  l_inputToGameKeyMapping <- jnewref 0.0
+  jr_catchReturn (\_ -> jseq
+        [ jwr l_inputToGameKeyMapping (jrd p_inputToGameKeyMapping)
+        , if ((jnot_v (c_BasicTouchInputFactory__uget_initialized (jrd this))) /= 0.0)
+            then (jseq
+                [ (c_BasicTouchInputFactory__uset_initialized (jrd this) 1.0)
+                , (jm_add_1__hO (c_BasicTouchInputFactory__uget_list (jrd this)) (c_BasicTouchInputFactory__uget_UP (jrd this)))
+                , if ((jrd jexc) /= 0.0)
+                    then ((jr_return 0.0))
+                    else (0.0)
+                , (jm_add_1__hO (c_BasicTouchInputFactory__uget_list (jrd this)) (c_BasicTouchInputFactory__uget_LEFT (jrd this)))
+                , if ((jrd jexc) /= 0.0)
+                    then ((jr_return 0.0))
+                    else (0.0)
+                , (jm_add_1__hO (c_BasicTouchInputFactory__uget_list (jrd this)) (c_BasicTouchInputFactory__uget_RIGHT (jrd this)))
+                , if ((jrd jexc) /= 0.0)
+                    then ((jr_return 0.0))
+                    else (0.0)
+                , (jm_add_1__hO (c_BasicTouchInputFactory__uget_list (jrd this)) (c_BasicTouchInputFactory__uget_DOWN (jrd this)))
+                , if ((jrd jexc) /= 0.0)
+                    then ((jr_return 0.0))
+                    else (0.0)
+                , (jm_add_1__hO (c_BasicTouchInputFactory__uget_list (jrd this)) (c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO (jrd this)))
+                , if ((jrd jexc) /= 0.0)
+                    then ((jr_return 0.0))
+                    else (0.0)
+                , (jm_add_1__hO (c_BasicTouchInputFactory__uget_list (jrd this)) (c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR (jrd this)))
+                , if ((jrd jexc) /= 0.0)
+                    then ((jr_return 0.0))
+                    else (0.0)
+                , (jm_add_1__hO (c_BasicTouchInputFactory__uget_list (jrd this)) (c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE (jrd this)))
+                , if ((jrd jexc) /= 0.0)
+                    then ((jr_return 0.0))
+                    else (0.0)
+                , (jm_add_1__hO (c_BasicTouchInputFactory__uget_list (jrd this)) (c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE (jrd this)))
+                , if ((jrd jexc) /= 0.0)
+                    then ((jr_return 0.0))
+                    else (0.0)
+                , (jm_add_1__hO (c_BasicTouchInputFactory__uget_list (jrd this)) (c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE (jrd this)))
+                , if ((jrd jexc) /= 0.0)
+                    then ((jr_return 0.0))
+                    else (0.0)
+                , (jm_add_1__hO (c_BasicTouchInputFactory__uget_list (jrd this)) (c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX (jrd this)))
+                , if ((jrd jexc) /= 0.0)
+                    then ((jr_return 0.0))
+                    else (0.0)
+                , (jm_updateAllList_2__hOO (jrd this) (c_BasicTouchInputFactory__uget_list (jrd this)) (jrd l_inputToGameKeyMapping))
+                , if ((jrd jexc) /= 0.0)
+                    then ((jr_return 0.0))
+                    else (0.0)
+                ])
+            else (0.0)
+        , 0.0
+        ])
+c_BasicTouchInputFactory__m_updateAll_1__pO :: Number -> Number -> Number
+c_BasicTouchInputFactory__m_updateAll_1__pO jp_this jp_p_inputToGameKeyMapping = do
+  this <- jnewref jp_this
+  p_inputToGameKeyMapping <- jnewref jp_p_inputToGameKeyMapping
+  l_inputToGameKeyMapping <- jnewref 0.0
+  jr_catchReturn (\_ -> jseq
+        [ jwr l_inputToGameKeyMapping (jrd p_inputToGameKeyMapping)
+        , (jm_updateAllList_2__hOO (jrd this) (jm_getList_0 (jrd this)) (jrd l_inputToGameKeyMapping))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , 0.0
+        ])
+c_BasicTouchInputFactory__m_updateAllList_2__pOO :: Number -> Number -> Number -> Number
+c_BasicTouchInputFactory__m_updateAllList_2__pOO jp_this jp_p_list jp_p_inputToGameKeyMapping = do
+  this <- jnewref jp_this
+  p_list <- jnewref jp_p_list
+  p_inputToGameKeyMapping <- jnewref jp_p_inputToGameKeyMapping
+  l_list <- jnewref 0.0
+  l_inputToGameKeyMapping <- jnewref 0.0
+  l_index <- jnewref 0.0
+  jfirst_N71159 <- jnewref 0.0
+  l_touchButtonInput <- jnewref 0.0
+  jr_catchReturn (\_ -> jseq
+        [ jwr l_list (jrd p_list)
+        , jwr l_inputToGameKeyMapping (jrd p_inputToGameKeyMapping)
+        , (jm_putF_3__hSOS (c_BasicTouchInputFactory__uget_logUtil (jrd this)) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (c_StringMaker__new_0 ju) (jgetf_START (c_CommonLabels__s_getInstance_0 ju))) (jm_size_0 (jrd l_list)))) (jrd this) (jr_str (jr_lit "jls_98f37eb3e7d8f3f1")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , jseq
+            [ jwr l_index (ji ((jm_size_0 (jrd l_list)) - 1.0))
+            , jwr jfirst_N71159 1.0
+            , jseq
+                [ jseq
+                    [ if (jnot ((jrd jfirst_N71159) /= 0.0))
+                        then (jwr l_index (ji ((jrd l_index) - 1.0)))
+                        else (0.0)
+                    , jwr jfirst_N71159 0.0
+                    ]
+                , jr_catchBreak (\_ -> jwhile (\_ -> (jnot (jnot ((jrd l_index) >= 0.0)))) (\_ -> jseq
+                            [ jseq
+                                [ jwr l_touchButtonInput (jm_get_1__hI (jrd l_list) (jrd l_index))
+                                , if ((jrd jexc) /= 0.0)
+                                    then ((jr_break ju))
+                                    else (0.0)
+                                , (jm_update_1__hO (jrd l_touchButtonInput) (jrd l_inputToGameKeyMapping))
+                                , if ((jrd jexc) /= 0.0)
+                                    then ((jr_break ju))
+                                    else (0.0)
+                                ]
+                            , jseq
+                                [ if (jnot ((jrd jfirst_N71159) /= 0.0))
+                                    then (jwr l_index (ji ((jrd l_index) - 1.0)))
+                                    else (0.0)
+                                , jwr jfirst_N71159 0.0
+                                ]
+                            ]))
+                ]
+            , if ((jrd jexc) /= 0.0)
+                then ((jr_return 0.0))
+                else (0.0)
+            , 0.0
+            ]
+        ])
+c_BasicTouchInputFactory__m_getList_0 :: Number -> Number
+c_BasicTouchInputFactory__m_getList_0 jp_this = do
+  this <- jnewref jp_this
+  (c_BasicTouchInputFactory__uget_list (jrd this))
+-- The String literals (UTF-16 code units) of this file
+-- jlit jls_6f4ace4b8c59b17e 66, 117, 116, 116, 111, 110, 32, 54
+-- jlit jls_bee0f7f658398a88 66, 117, 116, 116, 111, 110, 32, 53
+-- jlit jls_b5aac9bbead9ecd3 66, 117, 116, 116, 111, 110, 32, 52
+-- jlit jls_e4b0308f1c08e4b7 66, 117, 116, 116, 111, 110, 32, 51
+-- jlit jls_6f3694e281a2a048 66, 117, 116, 116, 111, 110, 32, 50
+-- jlit jls_32e47cd74038b8a7 66, 117, 116, 116, 111, 110, 32, 49
+-- jlit jls_1bf5573b0ad52ca8 85, 112, 32, 66, 117, 116, 116, 111, 110
+-- jlit jls_58db849edac20541 76, 101, 102, 116, 32, 66, 117, 116, 116, 111, 110
+-- jlit jls_04745aa65cb86251 82, 105, 103, 104, 116, 32, 66, 117, 116, 116, 111, 110
+-- jlit jls_7338a9c023134a0b 68, 111, 119, 110, 32, 66, 117, 116, 116, 111, 110
+-- jlit jls_381627bf5b079ffe 78, 111, 32, 66, 117, 116, 116, 111, 110
+-- jlit jls_98f37eb3e7d8f3f1 117, 112, 100, 97, 116, 101, 65, 108, 108
+

@@ -1,0 +1,403 @@
+-- 
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- *
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- *
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- *
+-- * Created By: Travis Berthelot
+-- *
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.system.os.android
+-- jclass AndroidOS extends GenericOperatingSystem
+-- jfield AndroidOS stringBuffer DEVICE_ID DEVICE_SOFTWARE_VERSION LINE_1_NUMBER OUYA
+c_AndroidOS__sinit :: JRef
+c_AndroidOS__sinit = jnewref 0.0
+c_AndroidOS__clinit :: JUnit -> Number
+c_AndroidOS__clinit _ =
+  if ((jrd c_AndroidOS__sinit) /= 0.0)
+    then (0.0)
+    else (jseq
+        [ jwr c_AndroidOS__sinit 1.0
+        , (c_GenericOperatingSystem__clinit ju)
+        , 0.0
+        ])
+c_AndroidOS__initFields :: Number -> Number
+c_AndroidOS__initFields jp_this = do
+  this <- jnewref jp_this
+  jr_catchReturn (\_ -> jseq
+        [ (c_AndroidOS__uset_stringBuffer (jrd this) (c_StringMaker__new_0 ju))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_AndroidOS__uset_DEVICE_ID (jrd this) (jr_str (jr_lit "jls_f346d006db43f10f")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_AndroidOS__uset_DEVICE_SOFTWARE_VERSION (jrd this) (jr_str (jr_lit "jls_c097604555d75341")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_AndroidOS__uset_LINE_1_NUMBER (jrd this) (jr_str (jr_lit "jls_db3f88e853451ad3")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_AndroidOS__uset_OUYA (jrd this) (jr_str (jr_lit "jls_75221d320a83d0b6")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , 0.0
+        ])
+c_AndroidOS__init_0 :: Number -> Number
+c_AndroidOS__init_0 jp_this = do
+  this <- jnewref jp_this
+  l_SDK_VERSION <- jnewref 0.0
+  l_properties <- jnewref 0.0
+  l_commonStrings <- jnewref 0.0
+  jr_catchReturn (\_ -> jseq
+        [ (c_GenericOperatingSystem__init_0 (jrd this))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_AndroidOS__initFields (jrd this))
+        , jwr l_SDK_VERSION (jm_getVersion_0 (c_AndroidInfoFactory__s_getInstance_0 ju))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , if ((jrd l_SDK_VERSION) > 10.0)
+            then ((c_AndroidOS__uset_scalable (jrd this) 1.0))
+            else (0.0)
+        , jwr l_properties (c_AndroidSystemProperties__s_getInstance_0 ju)
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , jwr l_commonStrings (c_CommonSeps__s_getInstance_0 ju)
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (c_AndroidOS__uget_DEVICE_ID (jrd this)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getDeviceId_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (c_AndroidOS__uget_DEVICE_SOFTWARE_VERSION (jrd this)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getDeviceSoftwareVersion_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (c_AndroidOS__uget_LINE_1_NUMBER (jrd this)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getLine1Number_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jr_str (jr_lit "jls_fe66e1ff3f30056d")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getNetworkCountryIso_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jr_str (jr_lit "jls_98b201eff358ecbb")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getNetworkOperator_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jr_str (jr_lit "jls_dc89602d2e3a7915")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getNetworkOperatorName_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jr_str (jr_lit "jls_a6270db2a6c96612")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_appendint_1__hI (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getNetworkType_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jr_str (jr_lit "jls_46551aacc76e5e1c")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_appendint_1__hI (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getPhoneType_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jr_str (jr_lit "jls_8beed33acd8edb13")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getSimCountryIso_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jr_str (jr_lit "jls_fc019879bdb0f7d9")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getSimOperator_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jr_str (jr_lit "jls_c8db87870fee0fab")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getSimOperatorName_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jr_str (jr_lit "jls_4a995ee2a7490aee")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getSimSerialNumber_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jr_str (jr_lit "jls_13e96c091e4ecf84")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getSubscriberId_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jr_str (jr_lit "jls_f84b9dc30ab7af41")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getVoiceMailAlphaTag_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jr_str (jr_lit "jls_b00dca2633d78ecf")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_EQUALS (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jm_getVoiceMailNumber_0 (jrd l_properties)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (c_AndroidOS__uget_stringBuffer (jrd this)) (jgetf_SPACE (jrd l_commonStrings)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , 0.0
+        ])
+c_AndroidOS__new_0 :: JUnit -> Number
+c_AndroidOS__new_0 _ = do
+  this <- jnewref 0.0
+  jr_catchReturn (\_ -> jseq
+        [ (c_AndroidOS__clinit ju)
+        , jwr this (jnew jcid_AndroidOS jsize_AndroidOS)
+        , (c_AndroidOS__init_0 (jrd this))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jrd this)
+        ])
+c_AndroidOS__m_isOverScan_0 :: Number -> Number
+c_AndroidOS__m_isOverScan_0 jp_this = do
+  this <- jnewref jp_this
+  l_properties <- jnewref 0.0
+  jr_catchReturn (\_ -> jseq
+        [ jwr l_properties (c_AndroidSystemProperties__s_getInstance_0 ju)
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , if ((jm_indexOf_1__hS (jm_toLowerCase_0 (jm_getDevice_0 (jrd l_properties))) (c_AndroidOS__uget_OUYA (jrd this))) >= 0.0)
+            then (1.0)
+            else (0.0)
+        ])
+c_AndroidOS__m_getOverScanXPercent_0 :: Number -> Number
+c_AndroidOS__m_getOverScanXPercent_0 jp_this = do
+  this <- jnewref jp_this
+  90.0
+c_AndroidOS__m_getOverScanYPercent_0 :: Number -> Number
+c_AndroidOS__m_getOverScanYPercent_0 jp_this = do
+  this <- jnewref jp_this
+  90.0
+c_AndroidOS__m_toString_0 :: Number -> Number
+c_AndroidOS__m_toString_0 jp_this = do
+  this <- jnewref jp_this
+  l_osBuffer <- jnewref 0.0
+  jr_catchReturn (\_ -> jseq
+        [ jwr l_osBuffer (c_StringMaker__new_0 ju)
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (jrd l_osBuffer) (c_GenericOperatingSystem__m_toString_0 (jrd this)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (jrd l_osBuffer) (jgetf_SPACE (c_CommonSeps__s_getInstance_0 ju)))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (jrd l_osBuffer) (jr_str (jr_lit "jls_e6ca4a3a9d35b086")))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_append_1__hS (jrd l_osBuffer) (jm_toString_0 (c_AndroidOS__uget_stringBuffer (jrd this))))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jm_toString_0 (jrd l_osBuffer))
+        ])
+-- The String literals (UTF-16 code units) of this file
+-- jlit jls_f346d006db43f10f 68, 101, 118, 105, 99, 101, 73, 100
+-- jlit jls_c097604555d75341 68, 101, 118, 105, 99, 101, 83, 111, 102, 116, 119, 97, 114, 101, 86, 101, 114, 115, 105, 111, 110
+-- jlit jls_db3f88e853451ad3 76, 105, 110, 101, 49, 78, 117, 109, 98, 101, 114
+-- jlit jls_75221d320a83d0b6 111, 117, 121, 97
+-- jlit jls_fe66e1ff3f30056d 78, 101, 116, 119, 111, 114, 107, 67, 111, 117, 110, 116, 114, 121, 73, 115, 111
+-- jlit jls_98b201eff358ecbb 78, 101, 116, 119, 111, 114, 107, 79, 112, 101, 114, 97, 116, 111, 114
+-- jlit jls_dc89602d2e3a7915 78, 101, 116, 119, 111, 114, 107, 79, 112, 101, 114, 97, 116, 111, 114, 78, 97, 109, 101
+-- jlit jls_a6270db2a6c96612 78, 101, 116, 119, 111, 114, 107, 84, 121, 112, 101
+-- jlit jls_46551aacc76e5e1c 80, 104, 111, 110, 101, 84, 121, 112, 101
+-- jlit jls_8beed33acd8edb13 83, 105, 109, 67, 111, 117, 110, 116, 114, 121, 73, 115, 111
+-- jlit jls_fc019879bdb0f7d9 83, 105, 109, 79, 112, 101, 114, 97, 116, 111, 114
+-- jlit jls_c8db87870fee0fab 83, 105, 109, 79, 112, 101, 114, 97, 116, 111, 114, 78, 97, 109, 101
+-- jlit jls_4a995ee2a7490aee 83, 105, 109, 83, 101, 114, 105, 97, 108, 78, 117, 109, 98, 101, 114
+-- jlit jls_13e96c091e4ecf84 83, 117, 98, 115, 99, 114, 105, 98, 101, 114, 73, 100
+-- jlit jls_f84b9dc30ab7af41 86, 111, 105, 99, 101, 77, 97, 105, 108, 65, 108, 112, 104, 97, 84, 97, 103
+-- jlit jls_b00dca2633d78ecf 86, 111, 105, 99, 101, 77, 97, 105, 108, 78, 117, 109, 98, 101, 114
+-- jlit jls_e6ca4a3a9d35b086 79, 116, 104, 101, 114, 32, 83, 121, 115, 116, 101, 109, 32, 73, 110, 102, 111, 58, 32, 10
+

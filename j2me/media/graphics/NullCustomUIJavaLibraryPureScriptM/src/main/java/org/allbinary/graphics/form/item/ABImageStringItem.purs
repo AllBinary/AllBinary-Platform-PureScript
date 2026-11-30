@@ -1,0 +1,41 @@
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.graphics.form.item
+-- jclass ABImageStringItem extends Object
+c_ABImageStringItem__sinit :: JRef
+c_ABImageStringItem__sinit = jnewref 0.0
+c_ABImageStringItem__clinit :: JUnit -> Number
+c_ABImageStringItem__clinit _ =
+  if ((jrd c_ABImageStringItem__sinit) /= 0.0)
+    then (0.0)
+    else (jseq
+        [ jwr c_ABImageStringItem__sinit 1.0
+        , (c_Object__clinit ju)
+        , 0.0
+        ])
+c_ABImageStringItem__initFields :: Number -> Number
+c_ABImageStringItem__initFields jp_this = do
+  this <- jnewref jp_this
+  0.0
+c_ABImageStringItem__init_0 :: Number -> Number
+c_ABImageStringItem__init_0 jp_this = do
+  this <- jnewref jp_this
+  jr_catchReturn (\_ -> jseq
+        [ (c_Object__init_0 (jrd this))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_ABImageStringItem__initFields (jrd this))
+        ])
+c_ABImageStringItem__new_0 :: JUnit -> Number
+c_ABImageStringItem__new_0 _ = do
+  this <- jnewref 0.0
+  jr_catchReturn (\_ -> jseq
+        [ (c_ABImageStringItem__clinit ju)
+        , jwr this (jnew jcid_ABImageStringItem jsize_ABImageStringItem)
+        , (c_ABImageStringItem__init_0 (jrd this))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jrd this)
+        ])
+

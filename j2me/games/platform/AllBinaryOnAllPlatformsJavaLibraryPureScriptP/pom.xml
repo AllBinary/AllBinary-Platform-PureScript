@@ -1,0 +1,72 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>AllBinaryOnAllPlatformsJavaLibraryPOMPureScript</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>AllBinaryOnAllPlatformsJavaLibraryPOMPureScript</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        <module>../j2me/HTMLForJ2MEJavaLibraryPureScriptM</module>
+        -->
+        
+        <module>../../../games/PreGameJ2MEJavaLibraryPureScriptP</module>
+        <module>../../GameJ2MELibraryPureScriptP</module>
+        <module>../../CombatGameJavaLibraryPOPureScriptM</module>
+        <module>../../AdvancedCombatGameJavaLibraryPureScriptP</module>
+        
+        <module>../j2me/AllBinaryOnJ2MEBasePlatformJavaLibraryPureScriptM</module>
+        
+        <!--<module>../j2me/AllBinaryOnJ2MEPlatformJavaLibraryPureScriptM</module>-->
+        
+        <module>../j2se/AllBinaryOnJ2SEBasePlatformJavaLibraryPureScriptM</module>
+        
+        <!--
+        <module>../j2se/AllBinaryOnJ2SEPlatformJavaLibraryPureScriptM</module>
+        
+        <module>../html/AllBinaryOnHTMLBasePlatformJavaLibraryPureScriptM</module>
+        <module>../html/AllBinaryOnHTMLPlatformJavaLibraryPureScriptM</module>
+
+        <module>../android/AllBinaryOnAndroidBasePlatformJavaLibraryPureScriptM</module>
+        <module>../android/AllBinaryOnAndroidBasePlatformDependenciesJavaLibraryPureScriptM</module>
+        <module>../android/AllBinaryOnAndroidPlatformJavaLibraryPureScriptM</module>
+        <module>../android/AllBinaryOnAndroidPlatformDependenciesJavaLibraryPureScriptM</module>
+        
+        -->
+        
+        <module>../AllBinaryOptionalBasePlatformJavaLibraryPureScriptM</module>
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

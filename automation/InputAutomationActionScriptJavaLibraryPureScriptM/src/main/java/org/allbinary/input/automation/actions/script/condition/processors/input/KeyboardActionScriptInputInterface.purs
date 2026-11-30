@@ -1,0 +1,39 @@
+-- 
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- *
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- *
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- *
+-- * Created By: Travis Berthelot
+-- *
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+-- jinterface KeyboardActionScriptInputInterface extends ProfileActionScriptInputInterface
+-- jabstract KeyboardActionScriptInputInterface getDelayBetweenKeys_0
+-- jabstract KeyboardActionScriptInputInterface getKeyArray_0
+-- jabstract KeyboardActionScriptInputInterface isPress_0
+-- jabstract KeyboardActionScriptInputInterface isRelease_0
+-- jabstract KeyboardActionScriptInputInterface isNormal_0
+-- jabstract KeyboardActionScriptInputInterface setPress_1
+-- jabstract KeyboardActionScriptInputInterface setRelease_1
+-- jabstract KeyboardActionScriptInputInterface setNormal_0
+-- jabstract KeyboardActionScriptInputInterface getText_0
+-- jabstract KeyboardActionScriptInputInterface setText_1
+-- jabstract KeyboardActionScriptInputInterface log_0
+c_KeyboardActionScriptInputInterface__sinit :: JRef
+c_KeyboardActionScriptInputInterface__sinit = jnewref 0.0
+c_KeyboardActionScriptInputInterface__clinit :: JUnit -> Number
+c_KeyboardActionScriptInputInterface__clinit _ =
+  if ((jrd c_KeyboardActionScriptInputInterface__sinit) /= 0.0)
+    then (0.0)
+    else (jseq
+        [ jwr c_KeyboardActionScriptInputInterface__sinit 1.0
+        , 0.0
+        ])
+

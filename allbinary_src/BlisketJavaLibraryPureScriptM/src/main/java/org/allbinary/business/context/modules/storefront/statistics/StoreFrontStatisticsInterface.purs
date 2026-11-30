@@ -1,0 +1,32 @@
+-- 
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- *
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- *
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- *
+-- * Created By: Travis Berthelot
+-- *
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.business.context.modules.storefront.statistics
+-- jinterface StoreFrontStatisticsInterface
+-- jabstract StoreFrontStatisticsInterface getAdvertisements_0
+-- jabstract StoreFrontStatisticsInterface getUsers_0
+-- jabstract StoreFrontStatisticsInterface getInventory_0
+-- jabstract StoreFrontStatisticsInterface getOrders_0
+c_StoreFrontStatisticsInterface__sinit :: JRef
+c_StoreFrontStatisticsInterface__sinit = jnewref 0.0
+c_StoreFrontStatisticsInterface__clinit :: JUnit -> Number
+c_StoreFrontStatisticsInterface__clinit _ =
+  if ((jrd c_StoreFrontStatisticsInterface__sinit) /= 0.0)
+    then (0.0)
+    else (jseq
+        [ jwr c_StoreFrontStatisticsInterface__sinit 1.0
+        , 0.0
+        ])
+

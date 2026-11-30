@@ -1,0 +1,115 @@
+-- 
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- *
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- *
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- *
+-- * Created By: Travis Berthelot
+-- *
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.input.motion.action
+-- jclass GameKeyCompleteMotionGestureInputEvent extends CompleteMotionGestureInputEvent implements GameKeyEventSourceInterface
+-- jfield GameKeyCompleteMotionGestureInputEvent gameKey gameKeyEvent
+c_GameKeyCompleteMotionGestureInputEvent__sinit :: JRef
+c_GameKeyCompleteMotionGestureInputEvent__sinit = jnewref 0.0
+c_GameKeyCompleteMotionGestureInputEvent__clinit :: JUnit -> Number
+c_GameKeyCompleteMotionGestureInputEvent__clinit _ =
+  if ((jrd c_GameKeyCompleteMotionGestureInputEvent__sinit) /= 0.0)
+    then (0.0)
+    else (jseq
+        [ jwr c_GameKeyCompleteMotionGestureInputEvent__sinit 1.0
+        , (c_CompleteMotionGestureInputEvent__clinit ju)
+        , 0.0
+        ])
+c_GameKeyCompleteMotionGestureInputEvent__initFields :: Number -> Number
+c_GameKeyCompleteMotionGestureInputEvent__initFields jp_this = do
+  this <- jnewref jp_this
+  jr_catchReturn (\_ -> jseq
+        [ (c_GameKeyCompleteMotionGestureInputEvent__uset_gameKey (jrd this) (c_GameKey__sget_NULL_GAME_KEY ju))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent (jrd this) (c_GameKeyEvent__sget_NONE ju))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , 0.0
+        ])
+c_GameKeyCompleteMotionGestureInputEvent__init_3 :: Number -> Number -> Number -> Number -> Number
+c_GameKeyCompleteMotionGestureInputEvent__init_3 jp_this jp_p_name jp_p_motionGestureInput jp_p_inputToGameKeyMapping = do
+  this <- jnewref jp_this
+  p_name <- jnewref jp_p_name
+  p_motionGestureInput <- jnewref jp_p_motionGestureInput
+  p_inputToGameKeyMapping <- jnewref jp_p_inputToGameKeyMapping
+  l_name <- jnewref 0.0
+  l_motionGestureInput <- jnewref 0.0
+  l_inputToGameKeyMapping <- jnewref 0.0
+  jr_catchReturn (\_ -> jseq
+        [ jwr l_name (jrd p_name)
+        , jwr l_motionGestureInput (jrd p_motionGestureInput)
+        , jwr l_inputToGameKeyMapping (jrd p_inputToGameKeyMapping)
+        , (c_CompleteMotionGestureInputEvent__init_2 (jrd this) (jrd l_name) (jrd l_motionGestureInput))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (c_GameKeyCompleteMotionGestureInputEvent__initFields (jrd this))
+        , 0.0
+        ])
+c_GameKeyCompleteMotionGestureInputEvent__new_3 :: Number -> Number -> Number -> Number
+c_GameKeyCompleteMotionGestureInputEvent__new_3 jp_p_name jp_p_motionGestureInput jp_p_inputToGameKeyMapping = do
+  p_name <- jnewref jp_p_name
+  p_motionGestureInput <- jnewref jp_p_motionGestureInput
+  p_inputToGameKeyMapping <- jnewref jp_p_inputToGameKeyMapping
+  this <- jnewref 0.0
+  jr_catchReturn (\_ -> jseq
+        [ (c_GameKeyCompleteMotionGestureInputEvent__clinit ju)
+        , jwr this (jnew jcid_GameKeyCompleteMotionGestureInputEvent jsize_GameKeyCompleteMotionGestureInputEvent)
+        , (c_GameKeyCompleteMotionGestureInputEvent__init_3 (jrd this) (jrd p_name) (jrd p_motionGestureInput) (jrd p_inputToGameKeyMapping))
+        , if ((jrd jexc) /= 0.0)
+            then ((jr_return 0.0))
+            else (0.0)
+        , (jrd this)
+        ])
+c_GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0 :: Number -> Number
+c_GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0 jp_this = do
+  this <- jnewref jp_this
+  0.0
+c_GameKeyCompleteMotionGestureInputEvent__m_update_0 :: Number -> Number
+c_GameKeyCompleteMotionGestureInputEvent__m_update_0 jp_this = do
+  this <- jnewref jp_this
+  0.0
+c_GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO :: Number -> Number -> Number
+c_GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO jp_this jp_p_gameKeyEvent = do
+  this <- jnewref jp_this
+  p_gameKeyEvent <- jnewref jp_p_gameKeyEvent
+  l_gameKeyEvent <- jnewref 0.0
+  jseq
+    [ jwr l_gameKeyEvent (jrd p_gameKeyEvent)
+    , (c_GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent (jrd this) (jrd l_gameKeyEvent))
+    , 0.0
+    ]
+c_GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 :: Number -> Number
+c_GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 jp_this = do
+  this <- jnewref jp_this
+  (c_GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent (jrd this))
+c_GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO :: Number -> Number -> Number
+c_GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO jp_this jp_p_gameKey = do
+  this <- jnewref jp_this
+  p_gameKey <- jnewref jp_p_gameKey
+  l_gameKey <- jnewref 0.0
+  jseq
+    [ jwr l_gameKey (jrd p_gameKey)
+    , (c_GameKeyCompleteMotionGestureInputEvent__uset_gameKey (jrd this) (jrd l_gameKey))
+    , 0.0
+    ]
+c_GameKeyCompleteMotionGestureInputEvent__m_getGameKey_0 :: Number -> Number
+c_GameKeyCompleteMotionGestureInputEvent__m_getGameKey_0 jp_this = do
+  this <- jnewref jp_this
+  (c_GameKeyCompleteMotionGestureInputEvent__uget_gameKey (jrd this))
+

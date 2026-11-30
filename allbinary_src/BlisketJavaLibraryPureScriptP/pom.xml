@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPPureScript</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPPureScript</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryPureScriptP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryPureScriptM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryPureScriptM</module>        
+
+        <module>../data/DataTableInterfacesPureScriptM</module>
+        
+        <module>../QueueJavaLibraryPureScriptM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryPureScriptM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryPureScriptM</module>
+
+        <module>../JavaUtilLibraryPureScriptM</module>
+        <module>../NullInitInfoJavaLibraryPureScriptM</module>        
+        <module>../InitInfoJavaLibraryPureScriptM</module>
+        <module>../PreLoaderHttpJavaLibraryPureScriptM</module>
+        
+        <module>../TagsBaseJavaLibraryPureScriptM</module>
+        <module>../CustomLoaderJavaLibraryPureScriptM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryPureScriptM</module>
+        <module>../logic/data/file/FileJavaLibraryPureScriptM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryPureScriptM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryPureScriptM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryPureScriptM</module>
+
+        <module>../VisualStyleJavaLibraryPureScriptM</module>
+
+        <module>../ConfigurationJavaLibraryPureScriptM</module>
+
+        <module>../VisualTransformBaseJavaLibraryPureScriptM</module>
+
+        <module>../CategoryBaseJavaLibraryPureScriptM</module>
+        <module>../CategoryJavaLibraryPureScriptM</module>
+
+        <module>../UserJavaLibraryPureScriptM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryPureScriptM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryPureScriptM</module>
+        <module>../PaymentGatewayJavaLibraryPureScriptM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryPureScriptM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryPureScriptM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryPureScriptM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryPureScriptM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryPureScriptM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryPureScriptM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryPureScriptM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryPureScriptM</module>
+        <module>../data/EntityVisualTransformJavaLibraryPureScriptM</module>
+        <module>../data/EntityUserJavaLibraryPureScriptM</module>
+        <module>../data/EntityWorkflowJavaLibraryPureScriptM</module>
+
+        <module>../SMTPConfigurationJavaLibraryPureScriptM</module>
+        <module>../SMTPBaseJavaLibraryPureScriptM</module>
+
+        <module>../VisualTransformJavaLibraryPureScriptM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryPureScriptM</module>
+        <module>../GatewayJavaLibraryPureScriptM</module>
+        
+        <module>../WorkflowBaseJavaLibraryPureScriptM</module>
+        <module>../WorkflowJavaLibraryPureScriptM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryPureScriptM</module>
+        <module>../BlisketPreVOJavaLibraryPureScriptM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryPureScriptM</module>
+
+        <module>../UserCommerceJavaLibraryPureScriptM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryPureScriptM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryPureScriptM</module>
+        <module>../BlisketBaseJavaLibraryPureScriptM</module>
+
+        <module>../logging/LoggingGAEAllPureScriptM</module>
+        <module>../BlisketJavaLibraryPureScriptM</module>
+        
+    </modules>
+
+</project>
+
